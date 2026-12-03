@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Newsreader", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #FAF8F5;
+  --color-surface: #FFFFFF;
+  --color-cream: #F2EDE6;
+  --color-ink: #1A1816;
+  --color-ink-soft: #5C5752;
+  --color-ink-muted: #8A837C;
+  --color-rule: #E6DFD5;
+  --color-terracotta: #B84A2F;
+  --color-terracotta-dark: #9E3C24;
+  --color-sage: #2A5C45;
+  --color-highlight: #FDF0C4;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+}
+
+/* Editorial article prose styling (both Reader & Tiptap Editor) */
+.vellum-prose {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  line-height: 1.78;
+  color: #1A1816;
+  letter-spacing: -0.005em;
+}
+
+.vellum-prose p {
+  margin-bottom: 1.45em;
+}
+
+.vellum-prose h1,
+.vellum-prose h2,
+.vellum-prose h3 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: #1A1816;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin-top: 1.8em;
+  margin-bottom: 0.65em;
+}
+
+.vellum-prose h2 {
+  font-size: 1.85rem;
+}
+
+.vellum-prose h3 {
+  font-size: 1.42rem;
+}
+
+.vellum-prose blockquote {
+  border-left: 3px solid #B84A2F;
+  padding-left: 1.25rem;
+  margin: 1.75rem 0;
+  font-style: italic;
+  color: #46413D;
+}
+
+.vellum-prose ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1.45em;
+}
+
+.vellum-prose ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 1.45em;
+}
+
+.vellum-prose li {
+  margin-bottom: 0.45em;
+}
+
+.vellum-prose a {
+  color: #B84A2F;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.vellum-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: #F2EDE6;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+}
+
+.vellum-prose pre {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  background: #1F1C19;
+  color: #F8F4EE;
+  padding: 1.25rem;
+  border-radius: 10px;
+  overflow-x: auto;
+  margin: 1.75rem 0;
+}
+
+.vellum-prose pre code {
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+.vellum-prose img {
+  border-radius: 8px;
+  margin: 2rem auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.vellum-prose hr {
+  border: 0;
+  border-top: 1px solid #E6DFD5;
+  margin: 2.5rem auto;
+  width: 40%;
+}
+
+/* Tiptap placeholder */
+.tiptap p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: #A09991;
+  pointer-events: none;
+  height: 0;
+  font-style: italic;
+}
+
+.tiptap:focus {
+  outline: none;
+}
+
+/* Inline highlight mark */
+.vellum-highlight {
+  background-color: #FDF0C4;
+  border-bottom: 2px solid #E5B94C;
+  padding: 0.05em 0.1em;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.vellum-highlight:hover {
+  background-color: #FAE39C;
+}
+
+/* Subtle clap burst animation */
+@keyframes clapFloat {
+  0% { opacity: 1; transform: translateY(0) scale(0.85); }
+  100% { opacity: 0; transform: translateY(-28px) scale(1.15); }
+}
+
+.animate-clap-float {
+  animation: clapFloat 650ms ease-out forwards;
+}
