@@ -1,12 +1,16 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
+<<<<<<< HEAD
 import { BrowserRouter } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
+=======
+>>>>>>> a2f36f43b88ae8c26c8ff6d6222277cc5353714d
 import App from './App';
 import './index.css';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
+<<<<<<< HEAD
     <BrowserRouter>
       <App />
       <Toaster
@@ -22,5 +26,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         }}
       />
     </BrowserRouter>
+=======
+    <App />
+>>>>>>> a2f36f43b88ae8c26c8ff6d6222277cc5353714d
   </React.StrictMode>
 );
