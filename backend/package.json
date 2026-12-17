@@ -1,24 +1,4 @@
 {
-<<<<<<< HEAD
-  "name": "jerney-backend",
-  "version": "1.0.0",
-  "description": "Jerney Blog Platform - Backend API",
-  "main": "src/index.js",
-  "scripts": {
-    "start": "node src/index.js",
-    "dev": "nodemon src/index.js",
-    "lint": "eslint src/ --ext .js"
-  },
-  "dependencies": {
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.5",
-    "express": "^4.21.0",
-    "pg": "^8.13.0"
-  },
-  "devDependencies": {
-    "eslint": "^8.57.0",
-    "nodemon": "^3.1.4"
-=======
   "name": "inkspire-backend",
   "version": "1.0.0",
   "description": "Inkspire publishing platform REST API & real-time server",
@@ -52,6 +32,5 @@
   },
   "devDependencies": {
     "nodemon": "^3.1.9"
->>>>>>> a2f36f43b88ae8c26c8ff6d6222277cc5353714d
   }
 }

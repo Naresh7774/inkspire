@@ -1,30 +1,3 @@
-<<<<<<< HEAD
-import { Routes, Route } from 'react-router-dom';
-import Navbar from './components/Navbar';
-import Home from './pages/Home';
-import PostDetail from './pages/PostDetail';
-import CreatePost from './pages/CreatePost';
-import EditPost from './pages/EditPost';
-
-function App() {
-  return (
-    <div className="app">
-      <div className="gradient-bg" />
-      <Navbar />
-      <main className="main-content">
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/post/:id" element={<PostDetail />} />
-          <Route path="/create" element={<CreatePost />} />
-          <Route path="/edit/:id" element={<EditPost />} />
-        </Routes>
-      </main>
-    </div>
-  );
-}
-
-export default App;
-=======
 import React from 'react';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { ToastProvider } from './context/ToastContext';
@@ -84,4 +57,3 @@ export default function App() {
     </BrowserRouter>
   );
 }
->>>>>>> a2f36f43b88ae8c26c8ff6d6222277cc5353714d
